@@ -1,1 +1,1 @@
-Welcome to the tfdeux wiki!
+Welcome to the TFDeux wiki!
