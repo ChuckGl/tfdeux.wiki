@@ -16,10 +16,6 @@ First, update and upgrade your RPi:
 sudo apt update
 sudo apt full-upgrade
 ```
-and install the Bluetooth development library so you can install the python pybluez module later
-```
-sudo apt-get install libbluetooth-dev
-```
 You will also need to install git and pip3 
 ```
 sudo apt-get install git python3-pip
@@ -46,6 +42,11 @@ A file called `requirements.txt` can be found in the `tfdeux/` directory. By run
 ```
 cd ~/tfdeux
 sudo pip3 install -r requirements.txt
+```
+## Set aioblescan permissions for BLE scanning.
+Run the following command to set permissions needed for aioblescan to run BLE scans.  If this command is not run, TFDeux will not be able to read the data from the Tilt Hydrometer.
+```
+sudo setcap 'cap_net_raw,cap_net_admin+eip' /usr/bin/python3.11
 ```
 
 # Configuration
