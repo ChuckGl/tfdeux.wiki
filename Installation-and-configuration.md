@@ -105,30 +105,30 @@ connections:
 
 ## Connection between components
 
-## Running TFBrew
+## Running TFDeux
 
 ### Running from the command line
 
-For testing purposes it is best to run TFBrew from the command line.
-In your tfbrew directory, issue the command
+For testing purposes it is best to run TFDeux from the command line.
+In your tfdeux directory, issue the command
 ```
-python3 tfbrew.py
+python3 tfdeux.py
 ```
 
 ### Automatic start on boot
 
 Raspian uses the [systemd startup and service manager](https://en.wikipedia.org/wiki/Systemd). To enable automatic startup on boot
 ```
-sudo cp tfbrew.service /etc/systemd/system/
+sudo cp tfdeux.service /etc/systemd/system/
 ```
 then enable automatic start by
 ```
-sudo systemctl enable tfbrew
+sudo systemctl enable tfdeux
 ```
-You can also start and stop tfbrew from the command line by
+You can also start and stop tfdeux from the command line by
 ```
-sudo services tfbrew stop
-sudo services tfbrew start
+sudo services tfdeux stop
+sudo services tfdeux start
 
 ```
 
