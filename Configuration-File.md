@@ -64,6 +64,26 @@ actors:
       plugin: TPLinkActor   # TPLink actor for heating
       ip: 192.168.1.2     # IP address of the TPLink device controlling heating
 ```
+### Tuya WiFi socket
+
+Plug your fridge into the Tuya socket or powerstrip and then have the TFDeux software control it over the network. No wiring needed.
+The risk is that if your WiFi isn't stable, the TFBrew will loose connection to the socket and can't controll your fridge or heater.
+
+Set up your Tuya socket/powerstrip using the Tuya app. You then need to find the IP address of your Tuya socket/powerstrip. This is probably easiest to do by logging into your WiFi router and seeing which IP address has been given to it. You will also need to get the device_id and local_key of the Tuya.  Finally, you need the dps number of the socket(s) you are using.
+
+You can configure this in the config.yaml file like this
+
+```yaml
+actors:
+  - Heating:
+      plugin: TuyaActor         # Tuya actor for warming
+      device_id: xxxx           # The device_id of the Tuya device
+      ip: 192.168.111.3         # IP address of the Tuya device controlling the warming
+      local_key: xxxx           # The local_key of the Tuya device
+      dps: 2                    # The dps_id of the socket controlling the warming
+      version: 3.3              # The version of the Tuya device. This is normally 3.3
+```
+
 
 ## Controller
 
